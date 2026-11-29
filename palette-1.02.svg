@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1960" viewBox="0 0 1400 1960">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#122426"/><stop offset="1" stop-color="#0B1618"/></linearGradient>
+<linearGradient id="vign" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#1B3A3C" stop-opacity="0.55"/><stop offset="0.6" stop-color="#101E20" stop-opacity="0"/>
+</linearGradient></defs>
+<rect width="1400" height="1960" fill="#0E1B1D"/>
+<rect width="1400" height="1960" fill="url(#vign)"/>
+<text x="60" y="74" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="34" fill="#F4F5E9" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Слово-бум! 1.02 — палитра вердиктов</text>
+<text x="60" y="108" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Пять наборов по четыре цвета. Синий — эталон каркаса (банки на столе), три остальных подобраны заново,</text>
+<text x="60" y="130" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">чтобы не совпадать с цветами Wordle. У каждого квадрата: ΔE — отличие от цвета Wordle, контраст буквы.</text>
+<rect x="60" y="168" width="1320" height="148" rx="18" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="88" y="202" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#7FD9C8" font-weight="700" text-anchor="start" letter-spacing="1.6" opacity="1">ЭТАЛОН — БЕРЁМ КАК ЕСТЬ</text>
+<g><rect x="92" y="220" width="40" height="68" fill="#2F6F9E"/><ellipse cx="112.0" cy="220" rx="20.0" ry="6.4" fill="#4989B8"/><ellipse cx="112.0" cy="288" rx="20.0" ry="6.4" fill="#2F6F9E"/><rect x="97.6" y="220" width="4.0" height="68" fill="#ffffff" opacity="0.16"/><text x="112.0" y="263.52" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="24.8" font-weight="800" fill="#F4F5E9" text-anchor="middle">?</text></g>
+<text x="156" y="242" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="20" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">Синяя банка — на столе, буква ещё не проверена</text>
+<text x="156" y="270" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="14" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">#2F6F9E  ·  это цвет tinB из каркаса 12.1: все несбитые банки остаются синими, как сейчас стоят на столе.</text>
+<text x="156" y="292" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="14" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Сбитая банка перекрашивается в один из трёх вердиктов и остаётся лежать на столе.</text>
+<rect x="1252" y="214" width="100" height="56" rx="12" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1302" y="238" font-family="'DejaVu Sans Mono',monospace" font-size="15" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#2F6F9E</text>
+<text x="1302" y="258" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 5.0</text>
+<text x="60" y="360" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#7FD9C8" font-weight="700" text-anchor="start" letter-spacing="1.6" opacity="1">ЧЕТЫРЕ СОСТОЯНИЯ БАНКИ</text>
+<rect x="60" y="378" width="316" height="104" rx="16" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<g><rect x="76" y="400" width="32" height="60" fill="#2F6F9E"/><ellipse cx="92.0" cy="400" rx="16.0" ry="5.12" fill="#4989B8"/><ellipse cx="92.0" cy="460" rx="16.0" ry="5.12" fill="#2F6F9E"/><rect x="80.48" y="400" width="3.2" height="60" fill="#ffffff" opacity="0.16"/><text x="92.0" y="438.4" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="19.84" font-weight="800" fill="#F4F5E9" text-anchor="middle">?</text></g>
+<text x="120" y="416" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">на столе</text>
+<text x="120" y="436" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">буква ещё не проверена</text>
+<text x="120" y="465" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">без маркера</text>
+<rect x="396" y="378" width="316" height="104" rx="16" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<g><rect x="412" y="400" width="32" height="60" fill="#17907F"/><ellipse cx="428.0" cy="400" rx="16.0" ry="5.12" fill="#31AA99"/><ellipse cx="428.0" cy="460" rx="16.0" ry="5.12" fill="#17907F"/><rect x="416.48" y="400" width="3.2" height="60" fill="#ffffff" opacity="0.16"/><text x="428.0" y="438.4" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="19.84" font-weight="800" fill="#101E20" text-anchor="middle">П</text></g>
+<text x="456" y="416" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">на своём месте</text>
+<text x="456" y="436" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">встаёт в клетку слова</text>
+<rect x="456" y="448" width="34" height="24" rx="7" fill="#17907F" opacity="1"/>
+<text x="473" y="465" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="14" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">✓</text>
+<text x="496" y="465" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">второй признак</text>
+<rect x="732" y="378" width="316" height="104" rx="16" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<g><rect x="748" y="400" width="32" height="60" fill="#E8A12A"/><ellipse cx="764.0" cy="400" rx="16.0" ry="5.12" fill="#FFBB44"/><ellipse cx="764.0" cy="460" rx="16.0" ry="5.12" fill="#E8A12A"/><rect x="752.48" y="400" width="3.2" height="60" fill="#ffffff" opacity="0.16"/><text x="764.0" y="438.4" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="19.84" font-weight="800" fill="#101E20" text-anchor="middle">О</text></g>
+<text x="792" y="416" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">есть в слове</text>
+<text x="792" y="436" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">ждёт своей клетки, потом зеленеет</text>
+<rect x="792" y="448" width="34" height="24" rx="7" fill="#E8A12A" opacity="1"/>
+<text x="809" y="465" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="14" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">•</text>
+<text x="832" y="465" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">второй признак</text>
+<rect x="1068" y="378" width="316" height="104" rx="16" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<g><rect x="1084" y="400" width="32" height="60" fill="#4F5E66"/><ellipse cx="1100.0" cy="400" rx="16.0" ry="5.12" fill="#697880"/><ellipse cx="1100.0" cy="460" rx="16.0" ry="5.12" fill="#4F5E66"/><rect x="1088.48" y="400" width="3.2" height="60" fill="#ffffff" opacity="0.16"/><text x="1100.0" y="438.4" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="19.84" font-weight="800" fill="#F4F5E9" text-anchor="middle">К</text></g>
+<text x="1128" y="416" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">нет в слове</text>
+<text x="1128" y="436" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">уходит в серый ряд</text>
+<rect x="1128" y="448" width="34" height="24" rx="7" fill="#4F5E66" opacity="1"/>
+<text x="1145" y="465" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="14" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">✕</text>
+<text x="1168" y="465" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">второй признак</text>
+<text x="60" y="530" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#7FD9C8" font-weight="700" text-anchor="start" letter-spacing="1.6" opacity="1">ПЯТЬ ВАРИАНТОВ</text>
+<text x="232" y="530" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">— выберите три цвета, синий одинаковый во всех</text>
+<rect x="60" y="552" width="1320" height="190" rx="18" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<rect x="84" y="576" width="40" height="40" rx="10" fill="#22464A" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="104" y="603" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="20" fill="#9FE7DA" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">A</text>
+<text x="138" y="596" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="23" fill="#F4F5E9" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Тил</text>
+<text x="138" y="622" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">зелень уходит в морской</text>
+<text x="138" y="640" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">самый «дорогой» вид</text>
+<rect x="138" y="656" width="108" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="192" y="674" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#F0B429" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">ΔE от Wordle 14</text>
+<rect x="256" y="656" width="118" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="315" y="674" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#9FE7DA" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">дальтоники ок</text>
+<rect x="400" y="578" width="86" height="86" rx="16" fill="#2F6F9E" opacity="1"/>
+<text x="443" y="636" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">?</text>
+<text x="443" y="684" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">стол</text>
+<text x="443" y="702" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#2F6F9E</text>
+<text x="443" y="720" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.9</text>
+<rect x="518" y="578" width="86" height="86" rx="16" fill="#17907F" opacity="1"/>
+<text x="561" y="636" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">П</text>
+<text x="592" y="604" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✓</text>
+<text x="561" y="684" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">на месте</text>
+<text x="561" y="702" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#17907F</text>
+<text x="561" y="720" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.3</text>
+<rect x="636" y="578" width="86" height="86" rx="16" fill="#E8A12A" opacity="1"/>
+<text x="679" y="636" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">О</text>
+<text x="710" y="604" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">•</text>
+<text x="679" y="684" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">есть в слове</text>
+<text x="679" y="702" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#E8A12A</text>
+<text x="679" y="720" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 7.8</text>
+<rect x="754" y="578" width="86" height="86" rx="16" fill="#4F5E66" opacity="1"/>
+<text x="797" y="636" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">К</text>
+<text x="828" y="604" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✕</text>
+<text x="797" y="684" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">нет в слове</text>
+<text x="797" y="702" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#4F5E66</text>
+<text x="797" y="720" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 6.1</text>
+<text x="896" y="578" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как это выглядит на столе</text>
+<g><rect x="900" y="596" width="38" height="66" fill="#2F6F9E"/><ellipse cx="919.0" cy="596" rx="19.0" ry="6.08" fill="#4989B8"/><ellipse cx="919.0" cy="662" rx="19.0" ry="6.08" fill="#2F6F9E"/><rect x="905.32" y="596" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="919.0" y="638.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">?</text></g>
+<g><rect x="962" y="596" width="38" height="66" fill="#17907F"/><ellipse cx="981.0" cy="596" rx="19.0" ry="6.08" fill="#31AA99"/><ellipse cx="981.0" cy="662" rx="19.0" ry="6.08" fill="#17907F"/><rect x="967.32" y="596" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="981.0" y="638.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">П</text></g>
+<g><rect x="1024" y="596" width="38" height="66" fill="#E8A12A"/><ellipse cx="1043.0" cy="596" rx="19.0" ry="6.08" fill="#FFBB44"/><ellipse cx="1043.0" cy="662" rx="19.0" ry="6.08" fill="#E8A12A"/><rect x="1029.32" y="596" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1043.0" y="638.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">О</text></g>
+<g><rect x="1086" y="596" width="38" height="66" fill="#4F5E66"/><ellipse cx="1105.0" cy="596" rx="19.0" ry="6.08" fill="#697880"/><ellipse cx="1105.0" cy="662" rx="19.0" ry="6.08" fill="#4F5E66"/><rect x="1091.32" y="596" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1105.0" y="638.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">К</text></g>
+<text x="1160" y="578" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как видят при дейтеранопии</text>
+<rect x="1160" y="596" width="38" height="38" rx="8" fill="#5D5484" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1179" y="648" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✓</text>
+<rect x="1206" y="596" width="38" height="38" rx="8" fill="#D1D662" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1225" y="648" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">•</text>
+<rect x="1252" y="596" width="38" height="38" rx="8" fill="#555464" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1271" y="648" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✕</text>
+<rect x="1300" y="596" width="56" height="38" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1328" y="614" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#9FE7DA" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">Δ 20</text>
+<text x="1328" y="628" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="9" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">между</text>
+<rect x="60" y="760" width="1320" height="190" rx="18" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<rect x="84" y="784" width="40" height="40" rx="10" fill="#22464A" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="104" y="811" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="20" fill="#9FE7DA" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">B</text>
+<text x="138" y="804" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="23" fill="#F4F5E9" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Хвоя</text>
+<text x="138" y="830" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">тёмная зелень + золото</text>
+<text x="138" y="848" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">ближе всего к столу</text>
+<rect x="138" y="864" width="108" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="192" y="882" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#F0B429" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">ΔE от Wordle 10</text>
+<rect x="256" y="864" width="118" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="315" y="882" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#F0B429" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">нужен маркер</text>
+<rect x="400" y="786" width="86" height="86" rx="16" fill="#2F6F9E" opacity="1"/>
+<text x="443" y="844" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">?</text>
+<text x="443" y="892" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">стол</text>
+<text x="443" y="910" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#2F6F9E</text>
+<text x="443" y="928" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.9</text>
+<rect x="518" y="786" width="86" height="86" rx="16" fill="#2F7D42" opacity="1"/>
+<text x="561" y="844" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">П</text>
+<text x="592" y="812" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✓</text>
+<text x="561" y="892" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">на месте</text>
+<text x="561" y="910" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#2F7D42</text>
+<text x="561" y="928" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.6</text>
+<rect x="636" y="786" width="86" height="86" rx="16" fill="#E0A81F" opacity="1"/>
+<text x="679" y="844" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">О</text>
+<text x="710" y="812" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">•</text>
+<text x="679" y="892" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">есть в слове</text>
+<text x="679" y="910" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#E0A81F</text>
+<text x="679" y="928" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 8.0</text>
+<rect x="754" y="786" width="86" height="86" rx="16" fill="#5A676D" opacity="1"/>
+<text x="797" y="844" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">К</text>
+<text x="828" y="812" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✕</text>
+<text x="797" y="892" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">нет в слове</text>
+<text x="797" y="910" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#5A676D</text>
+<text x="797" y="928" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 5.3</text>
+<text x="896" y="786" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как это выглядит на столе</text>
+<g><rect x="900" y="804" width="38" height="66" fill="#2F6F9E"/><ellipse cx="919.0" cy="804" rx="19.0" ry="6.08" fill="#4989B8"/><ellipse cx="919.0" cy="870" rx="19.0" ry="6.08" fill="#2F6F9E"/><rect x="905.32" y="804" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="919.0" y="846.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">?</text></g>
+<g><rect x="962" y="804" width="38" height="66" fill="#2F7D42"/><ellipse cx="981.0" cy="804" rx="19.0" ry="6.08" fill="#49975C"/><ellipse cx="981.0" cy="870" rx="19.0" ry="6.08" fill="#2F7D42"/><rect x="967.32" y="804" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="981.0" y="846.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">П</text></g>
+<g><rect x="1024" y="804" width="38" height="66" fill="#E0A81F"/><ellipse cx="1043.0" cy="804" rx="19.0" ry="6.08" fill="#FAC239"/><ellipse cx="1043.0" cy="870" rx="19.0" ry="6.08" fill="#E0A81F"/><rect x="1029.32" y="804" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1043.0" y="846.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">О</text></g>
+<g><rect x="1086" y="804" width="38" height="66" fill="#5A676D"/><ellipse cx="1105.0" cy="804" rx="19.0" ry="6.08" fill="#748187"/><ellipse cx="1105.0" cy="870" rx="19.0" ry="6.08" fill="#5A676D"/><rect x="1091.32" y="804" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1105.0" y="846.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">К</text></g>
+<text x="1160" y="786" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как видят при дейтеранопии</text>
+<rect x="1160" y="804" width="38" height="38" rx="8" fill="#575159" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1179" y="856" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✓</text>
+<rect x="1206" y="804" width="38" height="38" rx="8" fill="#CDD164" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1225" y="856" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">•</text>
+<rect x="1252" y="804" width="38" height="38" rx="8" fill="#5F5E6B" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1271" y="856" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✕</text>
+<rect x="1300" y="804" width="56" height="38" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1328" y="822" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#F0B429" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">Δ 6</text>
+<text x="1328" y="836" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="9" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">между</text>
+<rect x="60" y="968" width="1320" height="190" rx="18" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<rect x="84" y="992" width="40" height="40" rx="10" fill="#22464A" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="104" y="1019" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="20" fill="#9FE7DA" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">C</text>
+<text x="138" y="1012" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="23" fill="#F4F5E9" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Олива</text>
+<text x="138" y="1038" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">оливковый + глина</text>
+<text x="138" y="1056" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">тёплая пара</text>
+<rect x="138" y="1072" width="108" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="192" y="1090" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#F0B429" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">ΔE от Wordle 11</text>
+<rect x="256" y="1072" width="118" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="315" y="1090" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#F0B429" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">нужен маркер</text>
+<rect x="400" y="994" width="86" height="86" rx="16" fill="#2F6F9E" opacity="1"/>
+<text x="443" y="1052" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">?</text>
+<text x="443" y="1100" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">стол</text>
+<text x="443" y="1118" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#2F6F9E</text>
+<text x="443" y="1136" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.9</text>
+<rect x="518" y="994" width="86" height="86" rx="16" fill="#6B8E23" opacity="1"/>
+<text x="561" y="1052" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">П</text>
+<text x="592" y="1020" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✓</text>
+<text x="561" y="1100" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">на месте</text>
+<text x="561" y="1118" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#6B8E23</text>
+<text x="561" y="1136" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.5</text>
+<rect x="636" y="994" width="86" height="86" rx="16" fill="#C87F2E" opacity="1"/>
+<text x="679" y="1052" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">О</text>
+<text x="710" y="1020" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">•</text>
+<text x="679" y="1100" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">есть в слове</text>
+<text x="679" y="1118" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#C87F2E</text>
+<text x="679" y="1136" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 5.3</text>
+<rect x="754" y="994" width="86" height="86" rx="16" fill="#7B6F63" opacity="1"/>
+<text x="797" y="1052" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">К</text>
+<text x="828" y="1020" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✕</text>
+<text x="797" y="1100" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">нет в слове</text>
+<text x="797" y="1118" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#7B6F63</text>
+<text x="797" y="1136" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.4</text>
+<text x="896" y="994" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как это выглядит на столе</text>
+<g><rect x="900" y="1012" width="38" height="66" fill="#2F6F9E"/><ellipse cx="919.0" cy="1012" rx="19.0" ry="6.08" fill="#4989B8"/><ellipse cx="919.0" cy="1078" rx="19.0" ry="6.08" fill="#2F6F9E"/><rect x="905.32" y="1012" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="919.0" y="1054.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">?</text></g>
+<g><rect x="962" y="1012" width="38" height="66" fill="#6B8E23"/><ellipse cx="981.0" cy="1012" rx="19.0" ry="6.08" fill="#85A83D"/><ellipse cx="981.0" cy="1078" rx="19.0" ry="6.08" fill="#6B8E23"/><rect x="967.32" y="1012" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="981.0" y="1054.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">П</text></g>
+<g><rect x="1024" y="1012" width="38" height="66" fill="#C87F2E"/><ellipse cx="1043.0" cy="1012" rx="19.0" ry="6.08" fill="#E29948"/><ellipse cx="1043.0" cy="1078" rx="19.0" ry="6.08" fill="#C87F2E"/><rect x="1029.32" y="1012" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1043.0" y="1054.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">О</text></g>
+<g><rect x="1086" y="1012" width="38" height="66" fill="#7B6F63"/><ellipse cx="1105.0" cy="1012" rx="19.0" ry="6.08" fill="#95897D"/><ellipse cx="1105.0" cy="1078" rx="19.0" ry="6.08" fill="#7B6F63"/><rect x="1091.32" y="1012" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1105.0" y="1054.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">К</text></g>
+<text x="1160" y="994" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как видят при дейтеранопии</text>
+<rect x="1160" y="1012" width="38" height="38" rx="8" fill="#7A7756" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1179" y="1064" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✓</text>
+<rect x="1206" y="1012" width="38" height="38" rx="8" fill="#B1B651" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1225" y="1064" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">•</text>
+<rect x="1252" y="1012" width="38" height="38" rx="8" fill="#777867" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1271" y="1064" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✕</text>
+<rect x="1300" y="1012" width="56" height="38" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1328" y="1030" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#F0B429" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">Δ 9</text>
+<text x="1328" y="1044" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="9" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">между</text>
+<rect x="60" y="1176" width="1320" height="190" rx="18" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<rect x="84" y="1200" width="40" height="40" rx="10" fill="#22464A" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="104" y="1227" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="20" fill="#9FE7DA" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">D</text>
+<text x="138" y="1220" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="23" fill="#F4F5E9" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Мята</text>
+<text x="138" y="1246" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">мятный + медь</text>
+<text x="138" y="1264" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">максимум различий</text>
+<rect x="138" y="1280" width="108" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="192" y="1298" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#F0B429" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">ΔE от Wordle 12</text>
+<rect x="256" y="1280" width="118" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="315" y="1298" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#9FE7DA" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">дальтоники ок</text>
+<rect x="400" y="1202" width="86" height="86" rx="16" fill="#2F6F9E" opacity="1"/>
+<text x="443" y="1260" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">?</text>
+<text x="443" y="1308" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">стол</text>
+<text x="443" y="1326" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#2F6F9E</text>
+<text x="443" y="1344" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.9</text>
+<rect x="518" y="1202" width="86" height="86" rx="16" fill="#1FA88A" opacity="1"/>
+<text x="561" y="1260" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">П</text>
+<text x="592" y="1228" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✓</text>
+<text x="561" y="1308" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">на месте</text>
+<text x="561" y="1326" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#1FA88A</text>
+<text x="561" y="1344" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 5.7</text>
+<rect x="636" y="1202" width="86" height="86" rx="16" fill="#CF6A2C" opacity="1"/>
+<text x="679" y="1260" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">О</text>
+<text x="710" y="1228" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">•</text>
+<text x="679" y="1308" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">есть в слове</text>
+<text x="679" y="1326" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#CF6A2C</text>
+<text x="679" y="1344" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.7</text>
+<rect x="754" y="1202" width="86" height="86" rx="16" fill="#54626B" opacity="1"/>
+<text x="797" y="1260" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">К</text>
+<text x="828" y="1228" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✕</text>
+<text x="797" y="1308" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">нет в слове</text>
+<text x="797" y="1326" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#54626B</text>
+<text x="797" y="1344" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 5.7</text>
+<text x="896" y="1202" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как это выглядит на столе</text>
+<g><rect x="900" y="1220" width="38" height="66" fill="#2F6F9E"/><ellipse cx="919.0" cy="1220" rx="19.0" ry="6.08" fill="#4989B8"/><ellipse cx="919.0" cy="1286" rx="19.0" ry="6.08" fill="#2F6F9E"/><rect x="905.32" y="1220" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="919.0" y="1262.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">?</text></g>
+<g><rect x="962" y="1220" width="38" height="66" fill="#1FA88A"/><ellipse cx="981.0" cy="1220" rx="19.0" ry="6.08" fill="#39C2A4"/><ellipse cx="981.0" cy="1286" rx="19.0" ry="6.08" fill="#1FA88A"/><rect x="967.32" y="1220" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="981.0" y="1262.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">П</text></g>
+<g><rect x="1024" y="1220" width="38" height="66" fill="#CF6A2C"/><ellipse cx="1043.0" cy="1220" rx="19.0" ry="6.08" fill="#E98446"/><ellipse cx="1043.0" cy="1286" rx="19.0" ry="6.08" fill="#CF6A2C"/><rect x="1029.32" y="1220" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1043.0" y="1262.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">О</text></g>
+<g><rect x="1086" y="1220" width="38" height="66" fill="#54626B"/><ellipse cx="1105.0" cy="1220" rx="19.0" ry="6.08" fill="#6E7C85"/><ellipse cx="1105.0" cy="1286" rx="19.0" ry="6.08" fill="#54626B"/><rect x="1091.32" y="1220" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1105.0" y="1262.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">К</text></g>
+<text x="1160" y="1202" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как видят при дейтеранопии</text>
+<rect x="1160" y="1220" width="38" height="38" rx="8" fill="#6E6494" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1179" y="1272" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✓</text>
+<rect x="1206" y="1220" width="38" height="38" rx="8" fill="#B2B846" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1225" y="1272" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">•</text>
+<rect x="1252" y="1220" width="38" height="38" rx="8" fill="#5A5868" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1271" y="1272" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✕</text>
+<rect x="1300" y="1220" width="56" height="38" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1328" y="1238" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#9FE7DA" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">Δ 20</text>
+<text x="1328" y="1252" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="9" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">между</text>
+<rect x="60" y="1384" width="1320" height="190" rx="18" fill="#152628" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<rect x="84" y="1408" width="40" height="40" rx="10" fill="#22464A" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="104" y="1435" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="20" fill="#9FE7DA" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">E</text>
+<text x="138" y="1428" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="23" fill="#F4F5E9" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Изумруд</text>
+<text x="138" y="1454" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">самый яркий на тёмном столе</text>
+<rect x="138" y="1488" width="108" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="192" y="1506" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#F0B429" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">ΔE от Wordle 15</text>
+<rect x="256" y="1488" width="118" height="26" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="315" y="1506" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#9FE7DA" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">дальтоники ок</text>
+<rect x="400" y="1410" width="86" height="86" rx="16" fill="#2F6F9E" opacity="1"/>
+<text x="443" y="1468" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">?</text>
+<text x="443" y="1516" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">стол</text>
+<text x="443" y="1534" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#2F6F9E</text>
+<text x="443" y="1552" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 4.9</text>
+<rect x="518" y="1410" width="86" height="86" rx="16" fill="#00B386" opacity="1"/>
+<text x="561" y="1468" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">П</text>
+<text x="592" y="1436" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✓</text>
+<text x="561" y="1516" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">на месте</text>
+<text x="561" y="1534" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#00B386</text>
+<text x="561" y="1552" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 6.3</text>
+<rect x="636" y="1410" width="86" height="86" rx="16" fill="#F0B429" opacity="1"/>
+<text x="679" y="1468" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">О</text>
+<text x="710" y="1436" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">•</text>
+<text x="679" y="1516" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">есть в слове</text>
+<text x="679" y="1534" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#F0B429</text>
+<text x="679" y="1552" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 9.2</text>
+<rect x="754" y="1410" width="86" height="86" rx="16" fill="#4E5B63" opacity="1"/>
+<text x="797" y="1468" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="44" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">К</text>
+<text x="828" y="1436" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="15" fill="#F4F5E9" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="0.9">✕</text>
+<text x="797" y="1516" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">нет в слове</text>
+<text x="797" y="1534" font-family="'DejaVu Sans Mono',monospace" font-size="11.5" fill="#F4F5E9" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">#4E5B63</text>
+<text x="797" y="1552" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="10" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">контраст 6.4</text>
+<text x="896" y="1410" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как это выглядит на столе</text>
+<g><rect x="900" y="1428" width="38" height="66" fill="#2F6F9E"/><ellipse cx="919.0" cy="1428" rx="19.0" ry="6.08" fill="#4989B8"/><ellipse cx="919.0" cy="1494" rx="19.0" ry="6.08" fill="#2F6F9E"/><rect x="905.32" y="1428" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="919.0" y="1470.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">?</text></g>
+<g><rect x="962" y="1428" width="38" height="66" fill="#00B386"/><ellipse cx="981.0" cy="1428" rx="19.0" ry="6.08" fill="#1ACDA0"/><ellipse cx="981.0" cy="1494" rx="19.0" ry="6.08" fill="#00B386"/><rect x="967.32" y="1428" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="981.0" y="1470.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">П</text></g>
+<g><rect x="1024" y="1428" width="38" height="66" fill="#F0B429"/><ellipse cx="1043.0" cy="1428" rx="19.0" ry="6.08" fill="#FFCE43"/><ellipse cx="1043.0" cy="1494" rx="19.0" ry="6.08" fill="#F0B429"/><rect x="1029.32" y="1428" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1043.0" y="1470.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#101E20" text-anchor="middle">О</text></g>
+<g><rect x="1086" y="1428" width="38" height="66" fill="#4E5B63"/><ellipse cx="1105.0" cy="1428" rx="19.0" ry="6.08" fill="#68757D"/><ellipse cx="1105.0" cy="1494" rx="19.0" ry="6.08" fill="#4E5B63"/><rect x="1091.32" y="1428" width="3.8000000000000003" height="66" fill="#ffffff" opacity="0.16"/><text x="1105.0" y="1470.24" font-family="'Rubik','DejaVu Sans',sans-serif" font-size="23.56" font-weight="800" fill="#F4F5E9" text-anchor="middle">К</text></g>
+<text x="1160" y="1410" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="11.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">как видят при дейтеранопии</text>
+<rect x="1160" y="1428" width="38" height="38" rx="8" fill="#726795" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1179" y="1480" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✓</text>
+<rect x="1206" y="1428" width="38" height="38" rx="8" fill="#DCE06D" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1225" y="1480" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">•</text>
+<rect x="1252" y="1428" width="38" height="38" rx="8" fill="#535261" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1271" y="1480" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#8FA6A2" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">✕</text>
+<rect x="1300" y="1428" width="56" height="38" rx="8" fill="#0B1517" stroke="#2A4144" stroke-width="1" opacity="1"/>
+<text x="1328" y="1446" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#9FE7DA" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">Δ 21</text>
+<text x="1328" y="1460" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="9" fill="#8FA6A2" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1">между</text>
+<rect x="60" y="1604" width="1320" height="118" rx="18" fill="#1A1414" stroke="#5A2B2B" stroke-width="1" opacity="1"/>
+<text x="88" y="1636" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12" fill="#E88C8C" font-weight="700" text-anchor="start" letter-spacing="1.6" opacity="1">НЕ ИСПОЛЬЗУЕМ</text>
+<rect x="88" y="1650" width="60" height="52" rx="10" fill="#6AAA64" opacity="1"/>
+<text x="118" y="1684" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="19" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">✓</text>
+<text x="160" y="1668" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">зелёный Wordle</text>
+<text x="160" y="1688" font-family="'DejaVu Sans Mono',monospace" font-size="12" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">#6AAA64</text>
+<rect x="324" y="1650" width="60" height="52" rx="10" fill="#C9B458" opacity="1"/>
+<text x="354" y="1684" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="19" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">•</text>
+<text x="396" y="1668" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">жёлтый Wordle</text>
+<text x="396" y="1688" font-family="'DejaVu Sans Mono',monospace" font-size="12" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">#C9B458</text>
+<rect x="560" y="1650" width="60" height="52" rx="10" fill="#787C7E" opacity="1"/>
+<text x="590" y="1684" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="19" fill="#101E20" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">✕</text>
+<text x="632" y="1668" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">серый Wordle</text>
+<text x="632" y="1688" font-family="'DejaVu Sans Mono',monospace" font-size="12" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">#787C7E</text>
+<text x="816" y="1666" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13.5" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">Ровно эти три оттенка — «визитная карточка» Wordle.</text>
+<text x="816" y="1690" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="12.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Любой наш вариант отстоит от них по ΔE: 18…31 по зелёному, 14 по серому.</text>
+<text x="60" y="1764" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13" fill="#7FD9C8" font-weight="700" text-anchor="start" letter-spacing="1.6" opacity="1">ЧТО РЕКОМЕНДУЮ</text>
+<text x="60" y="1794" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="17" fill="#F4F5E9" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1">Вариант A «Тил» — синий #2F6F9E, зелёный #17907F, жёлтый #E8A12A, серый #4F5E66.</text>
+<text x="60" y="1820" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Дальше всех от Wordle по зелёному (ΔE 31) и по серому (ΔE 14), спокойно живёт на тёмном столе, а для дальтоников</text>
+<text x="60" y="1840" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">пары «зелёный—жёлтый» хватает (ΔE 20), но второй признак всё равно ставим: ✓ на месте, • есть в слове, ✕ нет в слове.</text>
+<text x="60" y="1872" font-family="'Rubik','Golos','DejaVu Sans',sans-serif" font-size="13.5" fill="#8FA6A2" font-weight="400" text-anchor="start" letter-spacing="0" opacity="0.9">Если хочется ярче — E «Изумруд» (ΔE 21 у дальтоников). Если нужен «тёплый» стол — C «Олива».</text>
+</svg>
